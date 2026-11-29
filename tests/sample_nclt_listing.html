@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>NCLT Order Date Search (sample fixture)</title></head>
+<body>
+  <!--
+    TribunalPulse offline parser fixture.
+
+    This is a hand-crafted sample that mirrors the structure of an NCLT
+    order-date-wise results table. Use it to validate scraper.parse_orders()
+    without touching the live (captcha-gated) portal:
+
+        python scraper.py --html-file tests/sample_nclt_listing.html
+
+    The case numbers, titles and PDF links below are fictional.
+  -->
+  <table class="views-table">
+    <thead>
+      <tr>
+        <th>S.No</th>
+        <th>Case No</th>
+        <th>Petitioner/Respondent</th>
+        <th>Bench</th>
+        <th>Order Date</th>
+        <th>Document</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>CP(IB)/123/2024</td>
+        <td>Alpha Infra Private Limited vs State Bank of India</td>
+        <td>New Delhi Bench Court-II</td>
+        <td>07/09/2026</td>
+        <td><a href="/sites/default/files/orders/alpha_infra_2026-09-07.pdf">View</a></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>IA/456/2026</td>
+        <td>Beta Traders Limited</td>
+        <td>New Delhi Bench Court-II</td>
+        <td>07/09/2026</td>
+        <td><a href="/sites/default/files/orders/beta_traders_2026-09-07.pdf">View</a></td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>CP/789/2025</td>
+        <td>Gamma Logistics LLP vs Union of India</td>
+        <td>Mumbai Bench Court-I</td>
+        <td>07/09/2026</td>
+        <td><a href="javascript:void(0)">View</a></td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
